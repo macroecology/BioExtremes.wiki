@@ -19,7 +19,7 @@ See this example:
 * Working Teams
      - [extremeFunction](/macroecology/BioExtremes/wiki/extremeFunction) 
 
-* [Source Data](/macroecology/BioExtremes/wiki/Data%20sources)  
+* [Data sources](/macroecology/BioExtremes/wiki/Data%20sources)  
 
 
  
