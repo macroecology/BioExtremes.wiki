@@ -14,4 +14,12 @@ See this example:
 * Daily notes
 
      - [day 1](/macroecology/BioExtremes/wiki/day_01) 
+     - [day 2](/macroecology/BioExtremes/wiki/day_01) 
+
+* Working Teams
+     - [extremeFunction](/macroecology/BioExtremes/wiki/extremeFunction) 
+
+* [Source Data](/macroecology/BioExtremes/wiki/Data%20sources)  
+
+
  
