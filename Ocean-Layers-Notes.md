@@ -11,14 +11,14 @@ Create 3 raster layers:
 * a land mask, where land is data and ocean is no data
 * an ocean mask, where ocean is data and land is no data
 
-# Create daily long-term means for SST from calibration dataset and regrid ("baseline climatology")
+# Create "baseline climatology" from observed data
 Using NOAA OI SST version 2 at 0.25 x 0.25 degree cell resolution from Jan 1, 1986 to Dec 31, 2005 (https://www.esrl.noaa.gov/psd/data/gridded/data.noaa.oisst.v2.highres.html)
 * Download data and upload to ftp site.
 * Generate Daily long-term means over period Jan 1, 1986 to Dec 31, 2005 (20-years)
 * Regrid to 0.5 x 0.5 spatial resolution within ocean mask.
 * Save as raster
 
-# Create daily long-term means for SST data from historical model ("historical climatology")
+# Create "historical climatology" from model
 * Download data and upload to ftp site (DONE)
 * Generate daily long-term means over period Jan 1, 1986 to Dec 31, 2005 (20-years)
 * Save as raster at native resolution
