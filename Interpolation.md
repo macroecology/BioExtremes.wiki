@@ -1,0 +1,1 @@
+* Information about different interpolation methods and its implementation in R https://www.neonscience.org/spatial-interpolation-basics 
